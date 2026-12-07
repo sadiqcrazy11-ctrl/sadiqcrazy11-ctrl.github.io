@@ -56,6 +56,12 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Al-Ilq: The Wolf's Three Names and the Monkey Rule | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/ilq.html
 - Al-Awda the Jerboa: A One-Line Entry and a Promise | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/awda-jerboa.html
 - Gray Camel (Al-Awraq): The Gray Camel Nobody Wanted to Ride | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/awraq-gray-camel.html
+- Axolotl: The Mexican Salamander That Never Grows Up | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/axolotl.html
+- Aye-Aye: The Lemur That Knocks on Trees and Points at Death | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/aye-aye.html
+- Narwhal: The Unicorn of the Sea Whose Tusk Can Taste the Water | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/narwhal.html
+- Platypus: The Egg-Laying Mammal That Made Scientists Check It for Stitches | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/platypus.html
+- Okapi: The Forest Giraffe That Science Didn't Believe Existed Until 1901 | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/okapi.html
+- Pangolin: The Walking Pinecone That Rolls Into a Ball and Eats 70 Million Insects a Year | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/pangolin.html
 - Al-Aws: The Wolf With a Human Name | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-aws.html
 - Al-Ilas: The Uncatchable Fish of Reconciliation | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-ilas.html
 - Snake That Performed Hajj: Al-Aym's Seven Circles Around the Ka'ba | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-aym.html
