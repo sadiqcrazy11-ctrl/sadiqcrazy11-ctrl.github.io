@@ -61,6 +61,7 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Narwhal: The Unicorn of the Sea Whose Tusk Can Taste the Water | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/narwhal.html
 - Platypus: The Egg-Laying Mammal That Made Scientists Check It for Stitches | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/platypus.html
 - Okapi: The Forest Giraffe That Science Didn't Believe Existed Until 1901 | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/okapi.html
+- Blobfish: Voted the World's Ugliest Animal — and It Only Looks Like That Because We Dragged It Up | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/blobfish.html
 - Pangolin: The Walking Pinecone That Rolls Into a Ball and Eats 70 Million Insects a Year | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/pangolin.html
 - The Strangest Animals in the World: 7 Real Creatures Too Weird to Believe | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/strangest-animals.html
 - Al-Aws: The Wolf With a Human Name | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-aws.html
