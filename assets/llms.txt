@@ -63,6 +63,7 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Okapi: The Forest Giraffe That Science Didn't Believe Existed Until 1901 | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/okapi.html
 - Blobfish: Voted the World's Ugliest Animal — and It Only Looks Like That Because We Dragged It Up | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/blobfish.html
 - Pangolin: The Walking Pinecone That Rolls Into a Ball and Eats 70 Million Insects a Year | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/pangolin.html
+- Star-Nosed Mole: The Animal With 22 Tentacles on Its Face That Can Smell Underwater | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/star-nosed-mole.html
 - The Strangest Animals in the World: 7 Real Creatures Too Weird to Believe | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/strangest-animals.html
 - Al-Aws: The Wolf With a Human Name | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-aws.html
 - Al-Ilas: The Uncatchable Fish of Reconciliation | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-ilas.html
