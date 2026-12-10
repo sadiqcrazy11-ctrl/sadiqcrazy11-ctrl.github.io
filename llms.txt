@@ -126,3 +126,4 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Surad Bird Facts: The Shrike That Hunts With Song | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/surad.html
 - Al-Yusi: The Hurr Bird of Iraq, Longer of Wing Than the Sparrowhawk | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-yusi.html
 - The Bee King (Al-Ya'sub): The Last Animal in Hayat al-Hayawan | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-yasub.html
+- Glass Frog: This Frog Is See-Through — You Can Watch Its Heart Beat Through Its Skin | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/glass-frog.html
