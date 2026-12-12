@@ -132,3 +132,6 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Dumbo Octopus: The Cutest Octopus in the World Lives Over 4 Miles Down — and It Flies With Its Ears | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/dumbo-octopus.html
 - Hairy Amber Snail: Trapped in Amber for 99 Million Years — and Named After a Rock Star | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/archaeospirostoma-flinti.html
 - Punch the Monkey: The Baby Macaque the World Loved — What Happened to Him? | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/punch-monkey.html
+- Punch the Monkey and His Toy: Why a Baby Macaque Clung to a Stuffed Orangutan | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/punch-mother-toy.html
+- Punch the Monkey's Last Two Days: The Illness Timeline and What We Still Don't Know | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/punch-illness-timeline.html
+- Japanese Macaque Facts: Punch's Species, the Snow Monkeys That Bathe in Hot Springs | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/japanese-macaque-facts.html
