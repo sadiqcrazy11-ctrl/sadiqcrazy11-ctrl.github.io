@@ -136,3 +136,5 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Deepwater Cardinalfish: A New Fish Found Inside Another Fish's Stomach — After 42 Years in a Museum | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/epigonus-masamunei.html
 - Tiger T-37 Recaptured: The Escaped Zoo Tiger Hunted for 8 Days | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/tiger-t37-recaptured.html
 - Tiger T-37 Will Never Be Exhibited: Why He Stays in Rehab for Life | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/tiger-t37-rehab.html
+- Shoebill: This Bird Stares Like a Dinosaur, Then Decapitates Fish With a 9-Inch Bill | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/shoebill.html
+- Tilcayo Cat: The First New Cat Species in Over 100 Years | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/tilcayo-cat.html
