@@ -87,7 +87,7 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Al-Buraq: The Heavenly Steed of the Night Journey | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-buraq.html
 - Barghan: The One-Line Entry With Two Pronunciations | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/barghan.html
 - Al-Barghuth: The Flea That Woke a Prophet for Fajr | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/barghuth.html
-- Al-Bara: The Bird Entry Promised in the Sin Chapter | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-bara.html
+- Al-Bara Bird (Al-Bara): What Is the Al-Samwil Bird in Hayat al-Hayawan? | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-bara.html
 - The Hoopoe Bird: Solomon's Messenger That Sees Water Underground: https://sadiqcrazy11-ctrl.github.io/assets/pages/hoopoe.html
 - The Elephant That Refused to Destroy Makkah — Abraha's Elephant Mahmud: https://sadiqcrazy11-ctrl.github.io/assets/pages/elephant.html
 - The Ant That Spoke to Solomon — An Entire Quran Chapter Named After It: https://sadiqcrazy11-ctrl.github.io/assets/pages/ant.html
@@ -143,3 +143,4 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Naked Mole Rat: It Lives 30 Years, Feels No Acid Pain — and Rules Like an Ant Queen | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/naked-mole-rat.html
 - Colorado Shrew: America Just Found a New Mammal Lighter Than a Nickel — First Since 1938 | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/colorado-shrew.html
 - Mantis Shrimp: This 7-Inch Hunter Punches at 10,000 g — and Sees 16 Kinds of Light | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/mantis-shrimp.html
+- Armored Tardigrade: Two New Species Found 330 Feet Down on an Underwater Mountain | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/armored-tardigrade.html
