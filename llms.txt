@@ -142,3 +142,6 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Colorado Shrew: America Just Found a New Mammal Lighter Than a Nickel — First Since 1938 | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/colorado-shrew.html
 - Mantis Shrimp: This 7-Inch Hunter Punches at 10,000 g — and Sees 16 Kinds of Light | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/mantis-shrimp.html
 - Armored Tardigrade: Two New Species Found 330 Feet Down on an Underwater Mountain | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/armored-tardigrade.html
+- Dog-Faced Bat: A Brand-New Species Was Hiding in Plain Sight — and Its DNA Is 7.2% Different | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/dog-faced-bat.html
+- Goblin Shark: This Pink Shark Fires Its Jaws Out of Its Face at 7 Miles per Hour | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/goblin-shark.html
+- Pygmy Long-Fingered Possum: Thought Extinct for 6,000 Years, Found Alive in New Guinea | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/pygmy-long-fingered-possum.html
