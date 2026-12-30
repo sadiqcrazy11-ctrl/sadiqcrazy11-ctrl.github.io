@@ -154,3 +154,4 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Echidna: This Spiny Mammal Lays One Egg, Has No Teeth — and Licks Up Ants With an 18cm Tongue | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/echidna.html
 - Blue Sea Dragon: This 3cm Slug Floats Upside Down and Steals a Man o' War's Sting | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/blue-sea-dragon.html
 - Pet Care Pricing Calculator: https://sadiqcrazy11-ctrl.github.io/assets/pages/pet-care-pricing-calculator.html
+- Japanese Spider Crab: This 12-Foot Giant Is Wider Than a Car — and It Decorates Itself With Sponges | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/japanese-spider-crab.html
