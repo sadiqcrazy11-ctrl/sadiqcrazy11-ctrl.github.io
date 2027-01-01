@@ -155,6 +155,7 @@ Every animal article is its own page. The full list of article URLs is in the si
 - Blue Sea Dragon: This 3cm Slug Floats Upside Down and Steals a Man o' War's Sting | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/blue-sea-dragon.html
 - Pet Care Pricing Calculator: https://sadiqcrazy11-ctrl.github.io/assets/pages/pet-care-pricing-calculator.html
 - Japanese Spider Crab: This 12-Foot Giant Is Wider Than a Car — and It Decorates Itself With Sponges | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/japanese-spider-crab.html
+- Echidna vs Hedgehog: One Lays an Egg, the Other Rolls Into a Ball | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/echidna-vs-hedgehog.html
 - Groundhog vs Prairie Dog: One Sleeps All Winter, the Other Runs a Town | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/groundhog-vs-prairie-dog.html
 - Bed Bug Dream Meaning (Al-Baqq): What a Bedbug Means in a Dream | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-baqq.html
 - Young Camel (al-Bakr): What Is a Young Camel Called? | Strange Tale About Animals: https://sadiqcrazy11-ctrl.github.io/assets/pages/al-bakr.html
@@ -170,6 +171,7 @@ Every animal article is its own page. The full list of article URLs is in the si
 
 ## Comparison pages
 
+- Echidna vs Hedgehog: https://sadiqcrazy11-ctrl.github.io/assets/pages/echidna-vs-hedgehog.html
 - Groundhog vs Prairie Dog: https://sadiqcrazy11-ctrl.github.io/assets/pages/groundhog-vs-prairie-dog.html
 
 ## How to cite
